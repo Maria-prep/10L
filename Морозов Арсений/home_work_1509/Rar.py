@@ -1,2 +1,3 @@
 a = int(input())
-print(a)
+t = a**2
+print(t)
